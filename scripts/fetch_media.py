@@ -53,18 +53,25 @@ def needed_frames(dataset: str) -> dict[str, list[int]]:
     return {v: sorted(s) for v, s in need.items()}
 
 
+SELECT_CHUNK = 40  # ffmpeg's expression parser fails on very long eq()+eq()+... chains (seen at 107 terms)
+
+
 def extract(video_path: str, indices: list[int], out_dir: pathlib.Path, dataset: str) -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
-    expr = "+".join(f"eq(n\\,{i})" for i in indices)
-    with tempfile.TemporaryDirectory() as tmp:
-        cmd = [ffmpeg_bin(), "-loglevel", "error", "-i", video_path, "-vf", f"select='{expr}'",
-               "-fps_mode", "passthrough", "-q:v", "2", f"{tmp}/%06d.jpg"]  # needs ffmpeg >= 5.1
-        subprocess.run(cmd, check=True)
-        got = sorted(os.listdir(tmp))
-        for i, name in zip(indices, got):
-            stem = f"{i + 1:06d}" if dataset == "ag" else f"{i:06d}"
-            shutil.move(f"{tmp}/{name}", out_dir / f"{stem}.jpg")
-    return len(got)
+    n = 0
+    for c in range(0, len(indices), SELECT_CHUNK):
+        chunk = indices[c:c + SELECT_CHUNK]
+        expr = "+".join(f"eq(n\\,{i})" for i in chunk)
+        with tempfile.TemporaryDirectory() as tmp:
+            cmd = [ffmpeg_bin(), "-loglevel", "error", "-i", video_path, "-vf", f"select='{expr}'",
+                   "-fps_mode", "passthrough", "-q:v", "2", f"{tmp}/%06d.jpg"]  # needs ffmpeg >= 5.1
+            subprocess.run(cmd, check=True, capture_output=True)
+            got = sorted(os.listdir(tmp))
+            for i, name in zip(chunk, got):
+                stem = f"{i + 1:06d}" if dataset == "ag" else f"{i:06d}"
+                shutil.move(f"{tmp}/{name}", out_dir / f"{stem}.jpg")
+            n += len(got)
+    return n
 
 
 class Source:
@@ -115,9 +122,13 @@ def work(args):
     out_dir = DATA / dataset / "frames" / video
     if out_dir.exists() and len(os.listdir(out_dir)) == len(idx):
         return video, len(idx), "cached"
-    with tempfile.TemporaryDirectory() as tmp:
-        path = src.materialise(video, tmp)
-        n = extract(path, idx, out_dir, dataset)
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = src.materialise(video, tmp)
+            n = extract(path, idx, out_dir, dataset)
+    except Exception as e:  # one bad video must not stop the run; it is reported and retried on rerun
+        err = e.stderr.decode()[-200:] if isinstance(e, subprocess.CalledProcessError) and e.stderr else repr(e)[:200]
+        return video, 0, f"short:error {err}"
     return video, n, "ok" if n == len(idx) else f"short:{n}/{len(idx)}"
 
 
