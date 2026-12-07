@@ -1,0 +1,12 @@
+{
+  "dataset": "vidvrd",
+  "source": "zip",
+  "videos": 810,
+  "missing_videos": [],
+  "status": {
+    "ok": 810
+  },
+  "short": [],
+  "frames_expected": 12411,
+  "seconds": 150
+}
