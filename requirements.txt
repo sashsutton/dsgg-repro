@@ -1,0 +1,13 @@
+# Local (CPU) environment: conda env "dsgg-hackathon" (Python 3.12).
+#   conda create -n dsgg-hackathon python=3.12 && conda activate dsgg-hackathon
+#   pip install -r requirements.txt
+# GPU machines are separate containers with their own requirements (added in M3).
+numpy
+pytest
+requests
+tqdm
+huggingface_hub
+gdown
+remotezip
+imageio-ffmpeg
+pillow

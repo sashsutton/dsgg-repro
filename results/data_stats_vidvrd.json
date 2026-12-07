@@ -1,0 +1,31 @@
+{
+  "source": "stride 15, 8-sample windows",
+  "splits": {
+    "train": {
+      "videos": 760,
+      "clips": 1209,
+      "framewise_triplets": 35829,
+      "trs_tuples": 16161,
+      "clips_without_relations": 296,
+      "framewise_per_trs_tuple": 2.217
+    },
+    "val": {
+      "videos": 40,
+      "clips": 60,
+      "framewise_triplets": 2124,
+      "trs_tuples": 985,
+      "clips_without_relations": 33,
+      "framewise_per_trs_tuple": 2.156
+    },
+    "test": {
+      "videos": 200,
+      "clips": 500,
+      "framewise_triplets": 34549,
+      "trs_tuples": 7897,
+      "clips_without_relations": 16,
+      "framewise_per_trs_tuple": 4.375
+    }
+  },
+  "object_classes": 35,
+  "predicate_classes": 132
+}

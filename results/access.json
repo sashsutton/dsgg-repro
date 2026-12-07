@@ -1,0 +1,131 @@
+{
+  "checked_at_utc": "2026-12-07T22:46:30Z",
+  "hf_models": {
+    "generator": {
+      "repo": "Qwen/Qwen3-VL-8B-Instruct",
+      "status": "ok",
+      "gated": false,
+      "license": "apache-2.0",
+      "last_modified": "2025-10-15T16:16:59.000Z"
+    },
+    "informativeness": {
+      "repo": "Qwen/Qwen3-VL-2B-Instruct",
+      "status": "ok",
+      "gated": false,
+      "license": "apache-2.0",
+      "last_modified": "2025-10-23T11:30:44.000Z"
+    },
+    "judge": {
+      "repo": "Qwen/Qwen3-VL-30B-A3B-Instruct-FP8",
+      "status": "ok",
+      "gated": false,
+      "license": "apache-2.0",
+      "last_modified": "2025-11-26T13:18:10.000Z"
+    },
+    "judge_crossfamily": {
+      "repo": "google/gemma-4-26B-A4B-it",
+      "status": "ok",
+      "gated": false,
+      "license": "apache-2.0",
+      "last_modified": "2026-07-20T16:42:12.000Z"
+    },
+    "sgret_embedder": {
+      "repo": "Qwen/Qwen3-VL-Embedding-2B",
+      "status": "ok",
+      "gated": false,
+      "license": "apache-2.0",
+      "last_modified": "2026-04-16T08:54:25.000Z"
+    },
+    "sgqa_answerer": {
+      "repo": "Qwen/Qwen3-8B",
+      "status": "ok",
+      "gated": false,
+      "license": "apache-2.0",
+      "last_modified": "2025-07-26T03:49:13.000Z"
+    },
+    "grounding": {
+      "repo": "facebook/sam3",
+      "status": "gated",
+      "gated": "manual",
+      "license": "other",
+      "last_modified": "2025-11-20T22:05:08.000Z"
+    },
+    "diversity_encoder": {
+      "repo": "jinaai/jina-embeddings-v3",
+      "status": "ok",
+      "gated": false,
+      "license": "cc-by-nc-4.0",
+      "last_modified": "2026-04-08T14:04:08.000Z"
+    },
+    "stretch_internvl": {
+      "repo": "OpenGVLab/InternVL3_5-8B",
+      "status": "ok",
+      "gated": false,
+      "license": "apache-2.0",
+      "last_modified": "2025-08-29T17:57:06.000Z"
+    }
+  },
+  "github": {
+    "ag_tools": {
+      "repo": "JingweiJ/ActionGenome",
+      "status": "ok",
+      "pushed_at": "2020-06-30T02:20:19Z",
+      "license": "MIT",
+      "archived": false
+    },
+    "sttran": {
+      "repo": "yrcong/STTran",
+      "status": "ok",
+      "pushed_at": "2022-08-22T02:08:59Z",
+      "license": "MIT",
+      "archived": false
+    },
+    "oed": {
+      "repo": "guanw-pku/OED",
+      "status": "ok",
+      "pushed_at": "2024-03-26T16:43:45Z",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    "tempura_stretch": {
+      "repo": "sayaknag/unbiasedSGG",
+      "status": "ok",
+      "pushed_at": "2025-09-09T20:23:57Z",
+      "license": "NOASSERTION",
+      "archived": false
+    }
+  },
+  "urls": {
+    "charades_480p_zip": {
+      "url": "https://ai2-public-datasets.s3-us-west-2.amazonaws.com/charades/Charades_v1_480.zip",
+      "status": "ok",
+      "http": 200,
+      "size_gb": 16.34
+    },
+    "vidvrd_page": {
+      "url": "https://xdshang.github.io/docs/imagenet-vidvrd.html",
+      "status": "ok",
+      "http": 200,
+      "size_gb": 0.0
+    }
+  },
+  "official_release": {
+    "search_hits": [
+      "ChocoWu/Awesome-Scene-Graph-Generation",
+      "mll-lab-nu/Awesome-Spatial-Intelligence-in-VLM",
+      "dennisrotondi/awesome-3D-scene-graphs",
+      "jonyzhang2023/awesome-embodied-vla-va-vln",
+      "SIBench/Awesome-Visual-Spatial-Reasoning",
+      "GT-RIPL/Awesome-LLM-Robotics",
+      "LJungang/Awesome-Video-Reasoning-Landscape",
+      "Xuchen-Li/llm-arxiv-daily",
+      "Klingsor-tyx/Awesome-Spatial-Cognitive-Map",
+      "Jasper0068/arxiv-papers-daily"
+    ],
+    "first_author_dsgg_repos": [],
+    "status": "not_found"
+  },
+  "needs_user": {
+    "gemini_2_5_pro": "needs the user's API key; availability unchecked"
+  }
+}

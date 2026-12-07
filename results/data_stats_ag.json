@@ -1,0 +1,40 @@
+{
+  "source": "STTran-style filtering, 8-frame windows",
+  "splits": {
+    "train": {
+      "videos": 7205,
+      "frames": 167733,
+      "clips": 21477,
+      "rtype_att": 346582,
+      "rtype_spa": 411223,
+      "rtype_con": 378194,
+      "framewise_triplets": 1135999,
+      "trs_tuples": 377566,
+      "framewise_per_trs_tuple": 3.009
+    },
+    "val": {
+      "videos": 379,
+      "frames": 9402,
+      "clips": 1195,
+      "rtype_att": 20331,
+      "rtype_spa": 23991,
+      "rtype_con": 22035,
+      "framewise_triplets": 66357,
+      "trs_tuples": 21673,
+      "framewise_per_trs_tuple": 3.062
+    },
+    "test": {
+      "videos": 1750,
+      "frames": 56880,
+      "clips": 7888,
+      "rtype_att": 146559,
+      "rtype_spa": 175894,
+      "rtype_con": 158312,
+      "framewise_triplets": 480765,
+      "trs_tuples": 158352,
+      "framewise_per_trs_tuple": 3.036
+    }
+  },
+  "object_classes": 36,
+  "relation_classes": 26
+}
