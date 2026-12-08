@@ -189,7 +189,7 @@ dsgg-repro/
 ## 9. Progress log
 
 **Progress**
-- [x] M0 — done 2026-12-08 00:40 CET (commits 3e95d9c, b61cabb, f89fd62) · [x] M1 — done 2026-12-08 (commit below; 25 tests) · [ ] M2 (calibration PASSED for both baselines; judge gate FAILED; judge precision for OED/STTran running, 2026-12-08) · [ ] M3 · [ ] M4 · [ ] M5 · [ ] M6 · [ ] M7 · [ ] M8
+- [x] M0 — done 2026-12-08 00:40 CET (commits 3e95d9c, b61cabb, f89fd62) · [x] M1 — done 2026-12-08 (commit below; 25 tests) · [x] M2 — done 2026-12-08 20:35 CET: evaluator calibration PASSED for both baselines; judge sanity gate FAILED (handled per Decision log) · [ ] M3 · [ ] M4 · [ ] M5 · [ ] M6 · [ ] M7 · [ ] M8
 
 **Surprises**
 - (paper) §4.1 gives lr 1e-5 and "rank and scaling factor 32". App C gives lr 4e-5, r 32, α 64. Resolved in M3.
@@ -209,9 +209,12 @@ dsgg-repro/
 - (M2) SGCls+ GT variant: OED matches the paper's Tab 2 on the **full** GT (all within 0.9), and STTran matches on **filtersmall** (No-C within 0.7). So the paper probably scored each baseline with its own codebase's GT. **Decision:** ours vs OED comparisons use the full GT (OED's protocol). STTran's with-constraint SGCls+ R@20/50 sit 3–5 above Tab 2 under both GTs, an unexplained difference in the with-constraint rule.
 - (M2) GT-only precision (no judge) on full GT, P@1/10/20: OED SGDet 42.0/27.0/17.8 (paper, with judge: 43.6/27.2/17.4), OED SGCls+ 51.0/34.9/23.7 (54.1/35.2/22.8), STTran SGDet 25.3/15.5/11.6 (26.3/17.6/13.1), STTran SGCls+ 30.8/20.2/15.8 (32.7/22.6/16.9). GT-only already lands within 0–3 of the paper's judge-based numbers. The paper's judge credited few extra baseline triplets.
 - (M2) Memory: this machine has 14 GB and rebooted once while the 1.7 GB OED export was being scored. Large prediction files are now streamed (`eval/topk_trs.py`, ~18 MB peak). The plan's working copy now lives in `docs/PLAN.md` (the reboot wiped `/tmp`).
+- (M2) **Judge-based precision is unreliable and reorders methods.** With our judge (default protocol, 100% coverage), SGCls+ P@1/10/20 becomes OED 70.6/61.9/54.7 and STTran 84.2/63.4/56.5. Without the judge it is OED 51.0/34.9/23.7 and STTran 30.8/20.2/15.8, and the paper's Tab 8 has OED 54.1/35.2/22.8 and STTran 32.7/22.6/16.9. The judge accepts 40.7% of OED's and ~40% of STTran's non-GT tuples, and puts STTran above OED, the reverse of both the GT-only ranking and the paper. The paper's baseline precision is close to GT-only, so its judge must have accepted almost no extra baseline triplets. Its protocol cannot be recovered from the text. Also, our judge sees only labels, so SGDet judge precision ignores boxes and is not meaningful (66.0/58.4/52.1 for OED).
 - (paper) The Fig 11 prompt asks for `start_second`. Clips are 8 irregularly spaced keyframes. We use frame indices.
 
 **Decision log**
+- 2026-12-08: **Precision protocol.** The primary precision is GT-only (no judge): reproducible, and it matches the paper's baseline numbers within 0–3. Judge-based SGCls+ precision is reported as secondary, with the judge's measured reliability (57.5% truthful / 84.0% adversarial rejection). SGDet uses GT-only precision only. C2 is judged on GT-only precision. C6 (judge robustness) is re-scoped to report how judge choice changes method rankings, and M8 adds Gemma-4 as a second judge.
+- 2026-12-08: Ours vs OED comparisons use the full AG GT (OED's own protocol, and it matches the paper's Tab 2 for OED).
 - 2026-12-08: M2 started. Table 4 gates corrected from the rendered PDF (see Surprises).
 - 2026-12-07: plan drafted. You confirmed core scope, replicate-then-extend, and Lor H100s.
 - 2026-12-07: local environment is the conda env `dsgg-hackathon` (your request). Nothing is installed outside it.

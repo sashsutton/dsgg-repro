@@ -1,0 +1,13 @@
+{
+  "P@1": 66.01,
+  "P@10": 58.37,
+  "P@20": 52.06,
+  "clips": 7888,
+  "tuples": 157760,
+  "judged": 129714,
+  "judge_missing": 0,
+  "judge_coverage": 1.0,
+  "mode": "sgdet",
+  "tiou": 0.5,
+  "pad": true
+}

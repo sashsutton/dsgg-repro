@@ -1,0 +1,19 @@
+{
+  "model": "Qwen/Qwen3-VL-30B-A3B-Instruct-FP8",
+  "requests": 129714,
+  "clips": 7888,
+  "req_per_clip": 16.44,
+  "generate_seconds": 525.1,
+  "load_seconds": 144.9,
+  "req_per_s": 247.03,
+  "clips_per_s": 15.022,
+  "frac_p_gt_0.5": 0.4169,
+  "yes_no_mass_below_0.9": 0,
+  "no_yes_no": 0,
+  "max_side": 640,
+  "ag_spatial_flip": true,
+  "interval": "frames",
+  "frame_labels": true,
+  "crop": false,
+  "note": ""
+}
