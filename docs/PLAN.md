@@ -228,7 +228,7 @@ dsgg-repro/
   - Zero-shot Qwen3-VL-8B (val): 17.9/19.7/22.4, 19.1/21.5/24.2; 45.7/14.7/8.6. 7.5% parse failures.
   - TRS fine-tuned on 10% (val): 33.2/34.3/36.5, 36.4/38.4/40.5; 51.6/25.8/14.9.
   - **MAIN, TRS on 20% (test):** 32.5/33.6/35.8, 35.1/36.9/38.9; 52.4/28.0/16.1; judge P 81.8/54.7/40.2.
-  - OED (test): 42.1/52.6/64.1, 44.3→43.8/55.4/66.2; 51.0/34.9/23.7; judge P 70.6/61.9/54.7.
+  - OED (test): 42.1/52.6/64.1, 43.8/55.4/66.2; 51.0/34.9/23.7; judge P 70.6/61.9/54.7.
   - Paper's own model: 47.3/61.1/71.7, 46.6/60.3/69.5; judge P 59.1/53.1/38.2.
   - At 20% data, C1 (recall > OED) and C2 (precision > OED) are **not reproduced**. Our recall saturates from K=10 to K=50 (35→39), because the model emits few distinct relations per frame. OED keeps gaining with K, and so does the paper's model.
 - (M3+) **C3 (TRS vs frame-wise, 10%, 400 val clips):** TRS training is 1.55× faster (paper 2.3×) and uses 37 vs 57 GiB. TRS scores higher: N R@10/20/50 35.0/37.0/39.0 vs 31.4/32.9/35.0, P@1/10/20 50.8/25.5/14.8 vs 45.0/22.9/12.4. Direction reproduced; the size differs (paper +1.3 R@10).
