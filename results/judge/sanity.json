@@ -1,0 +1,1151 @@
+{
+  "ag/adv": {
+    "acc": 84.0,
+    "n": 500
+  },
+  "ag/adv/att": {
+    "acc": 81.18,
+    "n": 85
+  },
+  "ag/adv/con": {
+    "acc": 89.47,
+    "n": 209
+  },
+  "ag/adv/spa": {
+    "acc": 79.61,
+    "n": 206
+  },
+  "ag/true": {
+    "acc": 55.8,
+    "n": 500
+  },
+  "ag/true/att": {
+    "acc": 52.94,
+    "n": 85
+  },
+  "ag/true/con": {
+    "acc": 56.94,
+    "n": 209
+  },
+  "ag/true/spa": {
+    "acc": 55.83,
+    "n": 206
+  },
+  "all/adv": {
+    "acc": 84.0,
+    "n": 1000
+  },
+  "all/true": {
+    "acc": 57.5,
+    "n": 1000
+  },
+  "vidvrd/adv": {
+    "acc": 84.0,
+    "n": 500
+  },
+  "vidvrd/adv/rel": {
+    "acc": 84.0,
+    "n": 500
+  },
+  "vidvrd/true": {
+    "acc": 59.2,
+    "n": 500
+  },
+  "vidvrd/true/rel": {
+    "acc": 59.2,
+    "n": 500
+  },
+  "gate_95_both_overall": false,
+  "per_relation": {
+    "ag/adv/above": [
+      92.9,
+      56
+    ],
+    "ag/adv/behind": [
+      88.9,
+      27
+    ],
+    "ag/adv/beneath": [
+      97.1,
+      35
+    ],
+    "ag/adv/carrying": [
+      69.2,
+      13
+    ],
+    "ag/adv/covered_by": [
+      86.4,
+      22
+    ],
+    "ag/adv/drinking_from": [
+      93.8,
+      16
+    ],
+    "ag/adv/eating": [
+      100.0,
+      16
+    ],
+    "ag/adv/have_it_on_the_back": [
+      100.0,
+      13
+    ],
+    "ag/adv/holding": [
+      100.0,
+      7
+    ],
+    "ag/adv/in": [
+      62.0,
+      50
+    ],
+    "ag/adv/in_front_of": [
+      94.1,
+      17
+    ],
+    "ag/adv/leaning_on": [
+      76.5,
+      17
+    ],
+    "ag/adv/looking_at": [
+      77.4,
+      53
+    ],
+    "ag/adv/lying_on": [
+      100.0,
+      17
+    ],
+    "ag/adv/not_contacting": [
+      85.7,
+      7
+    ],
+    "ag/adv/not_looking_at": [
+      87.5,
+      32
+    ],
+    "ag/adv/on_the_side_of": [
+      33.3,
+      21
+    ],
+    "ag/adv/sitting_on": [
+      100.0,
+      9
+    ],
+    "ag/adv/standing_on": [
+      100.0,
+      12
+    ],
+    "ag/adv/touching": [
+      75.0,
+      12
+    ],
+    "ag/adv/twisting": [
+      78.6,
+      14
+    ],
+    "ag/adv/wearing": [
+      66.7,
+      3
+    ],
+    "ag/adv/wiping": [
+      86.7,
+      15
+    ],
+    "ag/adv/writing_on": [
+      100.0,
+      16
+    ],
+    "ag/true/above": [
+      25.0,
+      4
+    ],
+    "ag/true/behind": [
+      39.1,
+      23
+    ],
+    "ag/true/beneath": [
+      87.0,
+      23
+    ],
+    "ag/true/carrying": [
+      0.0,
+      2
+    ],
+    "ag/true/covered_by": [
+      100.0,
+      3
+    ],
+    "ag/true/drinking_from": [
+      100.0,
+      2
+    ],
+    "ag/true/eating": [
+      75.0,
+      4
+    ],
+    "ag/true/holding": [
+      59.7,
+      62
+    ],
+    "ag/true/in": [
+      70.0,
+      10
+    ],
+    "ag/true/in_front_of": [
+      38.3,
+      94
+    ],
+    "ag/true/leaning_on": [
+      60.0,
+      5
+    ],
+    "ag/true/looking_at": [
+      81.2,
+      32
+    ],
+    "ag/true/lying_on": [
+      0.0,
+      4
+    ],
+    "ag/true/not_contacting": [
+      23.6,
+      55
+    ],
+    "ag/true/not_looking_at": [
+      35.8,
+      53
+    ],
+    "ag/true/on_the_side_of": [
+      80.8,
+      52
+    ],
+    "ag/true/sitting_on": [
+      76.5,
+      17
+    ],
+    "ag/true/standing_on": [
+      100.0,
+      2
+    ],
+    "ag/true/touching": [
+      78.3,
+      46
+    ],
+    "ag/true/wearing": [
+      100.0,
+      3
+    ],
+    "ag/true/wiping": [
+      100.0,
+      2
+    ],
+    "ag/true/writing_on": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/above": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/away": [
+      50.0,
+      6
+    ],
+    "vidvrd/adv/behind": [
+      25.0,
+      4
+    ],
+    "vidvrd/adv/beneath": [
+      88.9,
+      9
+    ],
+    "vidvrd/adv/bite": [
+      100.0,
+      6
+    ],
+    "vidvrd/adv/chase": [
+      100.0,
+      8
+    ],
+    "vidvrd/adv/creep_above": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/creep_away": [
+      50.0,
+      2
+    ],
+    "vidvrd/adv/creep_behind": [
+      100.0,
+      6
+    ],
+    "vidvrd/adv/creep_beneath": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/creep_front": [
+      83.3,
+      6
+    ],
+    "vidvrd/adv/creep_left": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/creep_next_to": [
+      50.0,
+      4
+    ],
+    "vidvrd/adv/creep_past": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/creep_toward": [
+      50.0,
+      2
+    ],
+    "vidvrd/adv/drive": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/fall_off": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/faster": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/feed": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/fight": [
+      100.0,
+      8
+    ],
+    "vidvrd/adv/fly_above": [
+      100.0,
+      7
+    ],
+    "vidvrd/adv/fly_away": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/fly_behind": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/fly_front": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/fly_left": [
+      75.0,
+      4
+    ],
+    "vidvrd/adv/fly_next_to": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/fly_past": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/fly_right": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/fly_with": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/front": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/hold": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/jump_above": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/jump_away": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/jump_beneath": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/jump_front": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/jump_left": [
+      100.0,
+      8
+    ],
+    "vidvrd/adv/jump_next_to": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/jump_past": [
+      100.0,
+      6
+    ],
+    "vidvrd/adv/jump_right": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/jump_toward": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/jump_with": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/kick": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/larger": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/left": [
+      80.0,
+      5
+    ],
+    "vidvrd/adv/lie_above": [
+      75.0,
+      4
+    ],
+    "vidvrd/adv/lie_behind": [
+      87.5,
+      8
+    ],
+    "vidvrd/adv/lie_beneath": [
+      100.0,
+      8
+    ],
+    "vidvrd/adv/lie_front": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/lie_left": [
+      83.3,
+      6
+    ],
+    "vidvrd/adv/lie_next_to": [
+      75.0,
+      4
+    ],
+    "vidvrd/adv/lie_right": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/lie_with": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/move_above": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/move_away": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/move_behind": [
+      62.5,
+      8
+    ],
+    "vidvrd/adv/move_beneath": [
+      33.3,
+      3
+    ],
+    "vidvrd/adv/move_front": [
+      33.3,
+      3
+    ],
+    "vidvrd/adv/move_left": [
+      50.0,
+      2
+    ],
+    "vidvrd/adv/move_next_to": [
+      37.5,
+      8
+    ],
+    "vidvrd/adv/move_past": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/move_right": [
+      50.0,
+      2
+    ],
+    "vidvrd/adv/move_toward": [
+      50.0,
+      2
+    ],
+    "vidvrd/adv/move_with": [
+      28.6,
+      7
+    ],
+    "vidvrd/adv/next_to": [
+      11.1,
+      9
+    ],
+    "vidvrd/adv/past": [
+      75.0,
+      4
+    ],
+    "vidvrd/adv/play": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/pull": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/ride": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/right": [
+      33.3,
+      6
+    ],
+    "vidvrd/adv/run_above": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/run_away": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/run_behind": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/run_beneath": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/run_front": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/run_left": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/run_next_to": [
+      33.3,
+      3
+    ],
+    "vidvrd/adv/run_past": [
+      60.0,
+      5
+    ],
+    "vidvrd/adv/run_right": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/run_toward": [
+      80.0,
+      5
+    ],
+    "vidvrd/adv/run_with": [
+      80.0,
+      5
+    ],
+    "vidvrd/adv/sit_above": [
+      87.5,
+      8
+    ],
+    "vidvrd/adv/sit_behind": [
+      75.0,
+      4
+    ],
+    "vidvrd/adv/sit_beneath": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/sit_front": [
+      80.0,
+      5
+    ],
+    "vidvrd/adv/sit_inside": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/sit_left": [
+      50.0,
+      2
+    ],
+    "vidvrd/adv/sit_next_to": [
+      80.0,
+      5
+    ],
+    "vidvrd/adv/sit_right": [
+      50.0,
+      4
+    ],
+    "vidvrd/adv/stand_above": [
+      75.0,
+      4
+    ],
+    "vidvrd/adv/stand_behind": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/stand_beneath": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/stand_front": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/stand_inside": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/stand_left": [
+      50.0,
+      2
+    ],
+    "vidvrd/adv/stand_next_to": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/stand_right": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/stand_with": [
+      83.3,
+      6
+    ],
+    "vidvrd/adv/stop_above": [
+      66.7,
+      6
+    ],
+    "vidvrd/adv/stop_behind": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/stop_beneath": [
+      100.0,
+      6
+    ],
+    "vidvrd/adv/stop_front": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/stop_left": [
+      100.0,
+      7
+    ],
+    "vidvrd/adv/stop_next_to": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/stop_right": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/stop_with": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/swim_behind": [
+      100.0,
+      6
+    ],
+    "vidvrd/adv/swim_beneath": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/swim_front": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/swim_left": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/swim_next_to": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/swim_right": [
+      100.0,
+      2
+    ],
+    "vidvrd/adv/swim_with": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/taller": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/touch": [
+      50.0,
+      4
+    ],
+    "vidvrd/adv/toward": [
+      50.0,
+      6
+    ],
+    "vidvrd/adv/walk_above": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/walk_away": [
+      100.0,
+      3
+    ],
+    "vidvrd/adv/walk_behind": [
+      80.0,
+      5
+    ],
+    "vidvrd/adv/walk_beneath": [
+      100.0,
+      1
+    ],
+    "vidvrd/adv/walk_front": [
+      100.0,
+      5
+    ],
+    "vidvrd/adv/walk_left": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/walk_next_to": [
+      66.7,
+      3
+    ],
+    "vidvrd/adv/walk_past": [
+      60.0,
+      5
+    ],
+    "vidvrd/adv/walk_toward": [
+      66.7,
+      3
+    ],
+    "vidvrd/adv/walk_with": [
+      100.0,
+      4
+    ],
+    "vidvrd/adv/watch": [
+      66.7,
+      3
+    ],
+    "vidvrd/true/behind": [
+      0.0,
+      3
+    ],
+    "vidvrd/true/beneath": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/creep_above": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/creep_behind": [
+      0.0,
+      3
+    ],
+    "vidvrd/true/creep_left": [
+      0.0,
+      1
+    ],
+    "vidvrd/true/creep_right": [
+      50.0,
+      2
+    ],
+    "vidvrd/true/faster": [
+      25.0,
+      4
+    ],
+    "vidvrd/true/feed": [
+      0.0,
+      2
+    ],
+    "vidvrd/true/fly_front": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/fly_left": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/fly_next_to": [
+      100.0,
+      3
+    ],
+    "vidvrd/true/fly_past": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/fly_with": [
+      100.0,
+      9
+    ],
+    "vidvrd/true/follow": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/front": [
+      16.7,
+      6
+    ],
+    "vidvrd/true/jump_left": [
+      50.0,
+      4
+    ],
+    "vidvrd/true/jump_right": [
+      0.0,
+      1
+    ],
+    "vidvrd/true/larger": [
+      53.3,
+      15
+    ],
+    "vidvrd/true/left": [
+      66.7,
+      3
+    ],
+    "vidvrd/true/lie_above": [
+      0.0,
+      1
+    ],
+    "vidvrd/true/lie_behind": [
+      0.0,
+      4
+    ],
+    "vidvrd/true/lie_front": [
+      50.0,
+      6
+    ],
+    "vidvrd/true/lie_left": [
+      88.9,
+      9
+    ],
+    "vidvrd/true/lie_next_to": [
+      100.0,
+      4
+    ],
+    "vidvrd/true/lie_right": [
+      75.0,
+      8
+    ],
+    "vidvrd/true/lie_with": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/move_behind": [
+      60.0,
+      5
+    ],
+    "vidvrd/true/move_beneath": [
+      62.5,
+      8
+    ],
+    "vidvrd/true/move_front": [
+      33.3,
+      3
+    ],
+    "vidvrd/true/move_left": [
+      40.0,
+      5
+    ],
+    "vidvrd/true/move_next_to": [
+      100.0,
+      3
+    ],
+    "vidvrd/true/move_past": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/move_right": [
+      0.0,
+      3
+    ],
+    "vidvrd/true/move_toward": [
+      50.0,
+      2
+    ],
+    "vidvrd/true/move_with": [
+      100.0,
+      3
+    ],
+    "vidvrd/true/next_to": [
+      0.0,
+      1
+    ],
+    "vidvrd/true/past": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/play": [
+      61.5,
+      13
+    ],
+    "vidvrd/true/ride": [
+      100.0,
+      4
+    ],
+    "vidvrd/true/right": [
+      25.0,
+      4
+    ],
+    "vidvrd/true/run_behind": [
+      0.0,
+      1
+    ],
+    "vidvrd/true/run_beneath": [
+      0.0,
+      1
+    ],
+    "vidvrd/true/run_front": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/run_left": [
+      33.3,
+      3
+    ],
+    "vidvrd/true/run_right": [
+      100.0,
+      3
+    ],
+    "vidvrd/true/run_with": [
+      100.0,
+      2
+    ],
+    "vidvrd/true/sit_above": [
+      100.0,
+      12
+    ],
+    "vidvrd/true/sit_behind": [
+      77.8,
+      9
+    ],
+    "vidvrd/true/sit_front": [
+      62.5,
+      8
+    ],
+    "vidvrd/true/sit_inside": [
+      100.0,
+      1
+    ],
+    "vidvrd/true/sit_left": [
+      90.0,
+      10
+    ],
+    "vidvrd/true/sit_next_to": [
+      50.0,
+      4
+    ],
+    "vidvrd/true/sit_right": [
+      80.0,
+      15
+    ],
+    "vidvrd/true/stand_above": [
+      100.0,
+      3
+    ],
+    "vidvrd/true/stand_behind": [
+      73.3,
+      15
+    ],
+    "vidvrd/true/stand_beneath": [
+      0.0,
+      3
+    ],
+    "vidvrd/true/stand_front": [
+      41.2,
+      17
+    ],
+    "vidvrd/true/stand_left": [
+      66.7,
+      27
+    ],
+    "vidvrd/true/stand_next_to": [
+      100.0,
+      9
+    ],
+    "vidvrd/true/stand_right": [
+      76.0,
+      25
+    ],
+    "vidvrd/true/stand_with": [
+      100.0,
+      12
+    ],
+    "vidvrd/true/stop_behind": [
+      20.0,
+      5
+    ],
+    "vidvrd/true/stop_beneath": [
+      0.0,
+      3
+    ],
+    "vidvrd/true/stop_left": [
+      0.0,
+      6
+    ],
+    "vidvrd/true/stop_right": [
+      0.0,
+      7
+    ],
+    "vidvrd/true/stop_with": [
+      0.0,
+      1
+    ],
+    "vidvrd/true/swim_behind": [
+      0.0,
+      3
+    ],
+    "vidvrd/true/swim_front": [
+      33.3,
+      9
+    ],
+    "vidvrd/true/swim_left": [
+      60.0,
+      5
+    ],
+    "vidvrd/true/swim_next_to": [
+      100.0,
+      2
+    ],
+    "vidvrd/true/swim_right": [
+      50.0,
+      4
+    ],
+    "vidvrd/true/swim_with": [
+      100.0,
+      4
+    ],
+    "vidvrd/true/taller": [
+      36.8,
+      19
+    ],
+    "vidvrd/true/touch": [
+      66.7,
+      3
+    ],
+    "vidvrd/true/walk_away": [
+      83.3,
+      6
+    ],
+    "vidvrd/true/walk_behind": [
+      33.3,
+      12
+    ],
+    "vidvrd/true/walk_beneath": [
+      0.0,
+      3
+    ],
+    "vidvrd/true/walk_front": [
+      14.3,
+      7
+    ],
+    "vidvrd/true/walk_left": [
+      16.7,
+      12
+    ],
+    "vidvrd/true/walk_next_to": [
+      90.0,
+      10
+    ],
+    "vidvrd/true/walk_right": [
+      53.8,
+      26
+    ],
+    "vidvrd/true/walk_toward": [
+      57.1,
+      7
+    ],
+    "vidvrd/true/walk_with": [
+      100.0,
+      3
+    ],
+    "vidvrd/true/watch": [
+      72.7,
+      11
+    ]
+  },
+  "sel/all/true": 55.8,
+  "sel/all/adv": 84.8,
+  "held/all/true": 59.2,
+  "held/all/adv": 83.2,
+  "worst_relations": [
+    [
+      "vidvrd/true/stop_left",
+      0.0,
+      6
+    ],
+    [
+      "vidvrd/true/stop_right",
+      0.0,
+      7
+    ],
+    [
+      "vidvrd/adv/next_to",
+      11.1,
+      9
+    ],
+    [
+      "vidvrd/true/walk_front",
+      14.3,
+      7
+    ],
+    [
+      "vidvrd/true/front",
+      16.7,
+      6
+    ],
+    [
+      "vidvrd/true/walk_left",
+      16.7,
+      12
+    ],
+    [
+      "vidvrd/true/stop_behind",
+      20.0,
+      5
+    ],
+    [
+      "ag/true/not_contacting",
+      23.6,
+      55
+    ],
+    [
+      "vidvrd/adv/move_with",
+      28.6,
+      7
+    ],
+    [
+      "ag/adv/on_the_side_of",
+      33.3,
+      21
+    ],
+    [
+      "vidvrd/true/walk_behind",
+      33.3,
+      12
+    ],
+    [
+      "vidvrd/true/swim_front",
+      33.3,
+      9
+    ]
+  ]
+}
