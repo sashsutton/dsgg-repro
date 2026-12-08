@@ -1,0 +1,21 @@
+STATUS 20:53:59 train frames fetched: 1 videos, 5s 6400/7131 videos, 5s 6600/7131 videos, 5s 6800/7131 videos, 5s 7000/7131 videos, 5s {   "dataset": "ag",   "source": "remote",   "videos": 7131,   "missing_videos": [],   "status": {     "cached": 7119,     "ok": 12   },   "short": [],   "frames_expected": 162412,   "seconds": 5 } DONE 
+STATUS 20:54:03 TRS10 train start
+STATUS 21:13:43 TRS10 train done: start 1796763243 killed 1796763548 at_step 60 end 1796764423 total_s 1180 
+STATUS 21:23:16 train frames fetched: 1 videos, 5s 6400/7131 videos, 5s 6600/7131 videos, 5s 6800/7131 videos, 5s 7000/7131 videos, 5s {   "dataset": "ag",   "source": "remote",   "videos": 7131,   "missing_videos": [],   "status": {     "cached": 7119,     "ok": 12   },   "short": [],   "frames_expected": 162412,   "seconds": 5 } DONE 
+STATUS 21:23:20 TRS10 train start
+STATUS 21:23:20 TRS10 train done: start 1796763243 killed 1796763548 at_step 60 end 1796764423 total_s 1180 
+STATUS 21:41:30 train frames fetched: 1 videos, 5s 6400/7131 videos, 5s 6600/7131 videos, 5s 6800/7131 videos, 5s 7000/7131 videos, 5s {   "dataset": "ag",   "source": "remote",   "videos": 7131,   "missing_videos": [],   "status": {     "cached": 7119,     "ok": 12   },   "short": [],   "frames_expected": 162412,   "seconds": 5 } DONE 
+STATUS 21:41:34 TRS10 train start
+STATUS 21:41:34 TRS10 train done: start 1796763243 killed 1796763548 at_step 60 end 1796764423 total_s 1180 
+STATUS 21:46:58 TRS10 eval done
+STATUS 21:46:58 FW10 train start
+STATUS 22:14:45 train frames fetched: 1 videos, 5s 6400/7131 videos, 5s 6600/7131 videos, 5s 6800/7131 videos, 5s 7000/7131 videos, 5s {   "dataset": "ag",   "source": "remote",   "videos": 7131,   "missing_videos": [],   "status": {     "cached": 7119,     "ok": 12   },   "short": [],   "frames_expected": 162412,   "seconds": 5 } DONE 
+STATUS 22:14:50 TRS10 train start
+STATUS 22:14:50 TRS10 train done: start 1796763243 killed 1796763548 at_step 60 end 1796764423 total_s 1180 
+STATUS 22:15:25 TRS10 eval done
+STATUS 22:15:25 FW10 train start
+STATUS 22:15:25 FW10 train done: start 1796766418 end 1796768062 total_s 1644 
+STATUS 22:22:11 FW10 eval done
+STATUS 22:22:11 MAIN frac 0.2
+STATUS 22:56:48 MAIN train done: start 1796768533 end 1796770608 total_s 2075 
+STATUS 23:26:57 MAIN test eval done

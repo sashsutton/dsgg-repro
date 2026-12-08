@@ -1,0 +1,11 @@
+<|im_start|>user
+Frame 1: <|vision_start|><|image_pad|><|vision_end|>
+Frame 2: <|vision_start|><|image_pad|><|vision_end|>
+Frame 3: <|vision_start|><|image_pad|><|vision_end|>
+Frame 4: <|vision_start|><|image_pad|><|vision_end|>
+Frame 5: <|vision_start|><|image_pad|><|vision_end|>
+Frame 6: <|vision_start|><|image_pad|><|vision_end|>
+Frame 7: <|vision_start|><|image_pad|><|vision_end|>
+Frame 8: <|vision_start|><|image_pad|><|vision_end|>
+Given the video, generate a python list of tuples in the form of ((subject-id, start-x, start-y), relation, (object-id, start-x, start-y), start_frame, end_frame).<|im_end|>
+<|im_start|>assistant

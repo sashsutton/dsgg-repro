@@ -1,0 +1,39 @@
+{
+  "model": "/root/merged/trs_main",
+  "lora": null,
+  "prompt": "ft",
+  "clips": 7888,
+  "parse_failures": 5,
+  "parse_failure_rate": 0.06,
+  "failed_clips": [
+    "AG/01THT.mp4#2",
+    "AG/31YNM.mp4#0",
+    "AG/MB281.mp4#2",
+    "AG/OJYDD.mp4#3",
+    "AG/W0J8C.mp4#3"
+  ],
+  "formats": {
+    "ft": 7888
+  },
+  "finish_reasons": {
+    "length": 2407,
+    "stop": 5481
+  },
+  "matched": 213464,
+  "bad_label": 1602,
+  "bad_pair": 6,
+  "duplicate": 46391,
+  "kept": 165465,
+  "kept_per_clip": 20.98,
+  "out_tokens_mean": 1126,
+  "out_tokens_max": 2048,
+  "max_pixels": 460800,
+  "max_tokens": 2048,
+  "timing": {
+    "load_seconds": 70,
+    "gen_seconds": 1634,
+    "clips_generated": 7888,
+    "clips_per_s": 4.827,
+    "out_tokens_per_s": 5435
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "/root/merged/fw10",
+  "lora": null,
+  "prompt": "ft",
+  "clips": 400,
+  "parse_failures": 5,
+  "parse_failure_rate": 1.25,
+  "failed_clips": [
+    "AG/974TA.mp4#0",
+    "AG/9UNLE.mp4#0",
+    "AG/A6R22.mp4#0",
+    "AG/A6R22.mp4#2",
+    "AG/A6R22.mp4#3"
+  ],
+  "formats": {
+    "ft": 400
+  },
+  "finish_reasons": {
+    "stop": 320,
+    "length": 80
+  },
+  "matched": 29988,
+  "bad_label": 1409,
+  "bad_pair": 0,
+  "duplicate": 9834,
+  "kept": 18745,
+  "kept_per_clip": 46.86,
+  "out_tokens_mean": 3101,
+  "out_tokens_max": 6144,
+  "max_pixels": 460800,
+  "max_tokens": 6144,
+  "timing": {
+    "load_seconds": 60,
+    "gen_seconds": 310,
+    "clips_generated": 400,
+    "clips_per_s": 1.289,
+    "out_tokens_per_s": 3997
+  }
+}

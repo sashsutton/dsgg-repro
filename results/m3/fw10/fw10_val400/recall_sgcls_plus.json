@@ -1,0 +1,24 @@
+{
+  "with": {
+    "R@10": 28.37,
+    "R@20": 29.45,
+    "R@50": 31.63,
+    "frames": 3029,
+    "frames_without_gt": 0,
+    "clips_missing_pred": 0,
+    "mode": "sgcls_plus",
+    "constraint": "with",
+    "pad": true
+  },
+  "no": {
+    "R@10": 31.43,
+    "R@20": 32.93,
+    "R@50": 35.01,
+    "frames": 3029,
+    "frames_without_gt": 0,
+    "clips_missing_pred": 0,
+    "mode": "sgcls_plus",
+    "constraint": "no",
+    "pad": true
+  }
+}

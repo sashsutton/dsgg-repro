@@ -1,0 +1,200 @@
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:1040: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3VLModel.forward`. Use `cache` instead.
+  output = func(self, *args, **kwargs)
+
+                                                        
+
+                                                        
+
+                                                        
+
+{'loss': '0.2637', 'grad_norm': '0.2153', 'learning_rate': '3.365e-05', 'token_acc': '0.9054', 'epoch': '0.298', 'global_step/max_steps': '160/537', 'elapsed_time': '10m 46s', 'remaining_time': '25m 22s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.038'}
+{'loss': '0.266', 'grad_norm': '0.1943', 'learning_rate': '3.32e-05', 'token_acc': '0.9041', 'epoch': '0.3073', 'global_step/max_steps': '165/537', 'elapsed_time': '11m 23s', 'remaining_time': '25m 39s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.138'}
+{'loss': '0.2566', 'grad_norm': '0.2128', 'learning_rate': '3.273e-05', 'token_acc': '0.9079', 'epoch': '0.3166', 'global_step/max_steps': '170/537', 'elapsed_time': '11m 57s', 'remaining_time': '25m 48s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.218'}
+{'loss': '0.2553', 'grad_norm': '0.182', 'learning_rate': '3.225e-05', 'token_acc': '0.908', 'epoch': '0.326', 'global_step/max_steps': '175/537', 'elapsed_time': '12m 33s', 'remaining_time': '25m 58s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.305'}
+{'loss': '0.2605', 'grad_norm': '0.2507', 'learning_rate': '3.176e-05', 'token_acc': '0.9074', 'epoch': '0.3353', 'global_step/max_steps': '180/537', 'elapsed_time': '13m 4s', 'remaining_time': '25m 56s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.358'}
+{'loss': '0.2733', 'grad_norm': '0.2116', 'learning_rate': '3.125e-05', 'token_acc': '0.9007', 'epoch': '0.3446', 'global_step/max_steps': '185/537', 'elapsed_time': '13m 37s', 'remaining_time': '25m 54s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.414'}
+{'loss': '0.2642', 'grad_norm': '0.2113', 'learning_rate': '3.074e-05', 'token_acc': '0.9035', 'epoch': '0.3539', 'global_step/max_steps': '190/537', 'elapsed_time': '14m 6s', 'remaining_time': '25m 45s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.451'}
+{'loss': '0.2507', 'grad_norm': '0.2017', 'learning_rate': '3.021e-05', 'token_acc': '0.9087', 'epoch': '0.3632', 'global_step/max_steps': '195/537', 'elapsed_time': '14m 34s', 'remaining_time': '25m 33s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.483'}
+{'loss': '0.2613', 'grad_norm': '0.2163', 'learning_rate': '2.968e-05', 'token_acc': '0.9049', 'epoch': '0.3725', 'global_step/max_steps': '200/537', 'elapsed_time': '14m 52s', 'remaining_time': '25m 3s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.46'}
+{'loss': '0.249', 'grad_norm': '0.235', 'learning_rate': '2.913e-05', 'token_acc': '0.9086', 'epoch': '0.3818', 'global_step/max_steps': '205/537', 'elapsed_time': '15m 11s', 'remaining_time': '24m 35s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.442'}
+{'loss': '0.2674', 'grad_norm': '0.2534', 'learning_rate': '2.858e-05', 'token_acc': '0.9042', 'epoch': '0.3912', 'global_step/max_steps': '210/537', 'elapsed_time': '15m 28s', 'remaining_time': '24m 5s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.42'}
+{'loss': '0.2429', 'grad_norm': '0.1763', 'learning_rate': '2.802e-05', 'token_acc': '0.9111', 'epoch': '0.4005', 'global_step/max_steps': '215/537', 'elapsed_time': '15m 45s', 'remaining_time': '23m 36s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.397'}
+{'loss': '0.2564', 'grad_norm': '0.1945', 'learning_rate': '2.745e-05', 'token_acc': '0.9077', 'epoch': '0.4098', 'global_step/max_steps': '220/537', 'elapsed_time': '16m 3s', 'remaining_time': '23m 7s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.376'}
+{'loss': '0.2583', 'grad_norm': '0.2474', 'learning_rate': '2.688e-05', 'token_acc': '0.9057', 'epoch': '0.4191', 'global_step/max_steps': '225/537', 'elapsed_time': '16m 21s', 'remaining_time': '22m 41s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.361'}
+{'loss': '0.257', 'grad_norm': '0.2053', 'learning_rate': '2.63e-05', 'token_acc': '0.9057', 'epoch': '0.4284', 'global_step/max_steps': '230/537', 'elapsed_time': '16m 39s', 'remaining_time': '22m 14s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.344'}
+{'loss': '0.2635', 'grad_norm': '0.2324', 'learning_rate': '2.571e-05', 'token_acc': '0.9042', 'epoch': '0.4377', 'global_step/max_steps': '235/537', 'elapsed_time': '16m 56s', 'remaining_time': '21m 45s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.323'}
+{'loss': '0.2477', 'grad_norm': '0.2638', 'learning_rate': '2.512e-05', 'token_acc': '0.9111', 'epoch': '0.447', 'global_step/max_steps': '240/537', 'elapsed_time': '17m 12s', 'remaining_time': '21m 17s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.3'}
+{'loss': '0.2477', 'grad_norm': '0.2347', 'learning_rate': '2.452e-05', 'token_acc': '0.9102', 'epoch': '0.4563', 'global_step/max_steps': '245/537', 'elapsed_time': '17m 30s', 'remaining_time': '20m 52s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.287'}
+{'loss': '0.2617', 'grad_norm': '0.2677', 'learning_rate': '2.392e-05', 'token_acc': '0.9047', 'epoch': '0.4657', 'global_step/max_steps': '250/537', 'elapsed_time': '17m 47s', 'remaining_time': '20m 25s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.269'}
+{'loss': '0.2527', 'grad_norm': '0.2529', 'learning_rate': '2.331e-05', 'token_acc': '0.9096', 'epoch': '0.475', 'global_step/max_steps': '255/537', 'elapsed_time': '18m 3s', 'remaining_time': '19m 58s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.247'}
+{'loss': '0.2529', 'grad_norm': '0.2343', 'learning_rate': '2.27e-05', 'token_acc': '0.9068', 'epoch': '0.4843', 'global_step/max_steps': '260/537', 'elapsed_time': '18m 20s', 'remaining_time': '19m 32s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.231'}
+{'loss': '0.2594', 'grad_norm': '0.2436', 'learning_rate': '2.209e-05', 'token_acc': '0.9057', 'epoch': '0.4936', 'global_step/max_steps': '265/537', 'elapsed_time': '18m 36s', 'remaining_time': '19m 5s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.211'}
+{'loss': '0.2565', 'grad_norm': '0.2144', 'learning_rate': '2.148e-05', 'token_acc': '0.9078', 'epoch': '0.5029', 'global_step/max_steps': '270/537', 'elapsed_time': '18m 55s', 'remaining_time': '18m 42s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.202'}
+{'loss': '0.255', 'grad_norm': '0.2071', 'learning_rate': '2.086e-05', 'token_acc': '0.9088', 'epoch': '0.5122', 'global_step/max_steps': '275/537', 'elapsed_time': '19m 12s', 'remaining_time': '18m 18s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.189'}
+{'loss': '0.2561', 'grad_norm': '0.2437', 'learning_rate': '2.025e-05', 'token_acc': '0.9063', 'epoch': '0.5215', 'global_step/max_steps': '280/537', 'elapsed_time': '19m 29s', 'remaining_time': '17m 53s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.175'}
+{'loss': '0.2431', 'grad_norm': '0.2503', 'learning_rate': '1.963e-05', 'token_acc': '0.9127', 'epoch': '0.5308', 'global_step/max_steps': '285/537', 'elapsed_time': '19m 46s', 'remaining_time': '17m 29s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.161'}
+{'loss': '0.2602', 'grad_norm': '0.5007', 'learning_rate': '1.901e-05', 'token_acc': '0.9042', 'epoch': '0.5402', 'global_step/max_steps': '290/537', 'elapsed_time': '20m 2s', 'remaining_time': '17m 4s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.144'}
+{'loss': '0.249', 'grad_norm': '0.2121', 'learning_rate': '1.84e-05', 'token_acc': '0.9101', 'epoch': '0.5495', 'global_step/max_steps': '295/537', 'elapsed_time': '20m 19s', 'remaining_time': '16m 40s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.131'}
+{'loss': '0.2491', 'grad_norm': '0.1976', 'learning_rate': '1.779e-05', 'token_acc': '0.9092', 'epoch': '0.5588', 'global_step/max_steps': '300/537', 'elapsed_time': '20m 36s', 'remaining_time': '16m 16s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.119'}
+{'loss': '0.2521', 'grad_norm': '0.2139', 'learning_rate': '1.718e-05', 'token_acc': '0.9075', 'epoch': '0.5681', 'global_step/max_steps': '305/537', 'elapsed_time': '20m 54s', 'remaining_time': '15m 54s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.11'}
+{'loss': '0.2606', 'grad_norm': '0.2935', 'learning_rate': '1.657e-05', 'token_acc': '0.9037', 'epoch': '0.5774', 'global_step/max_steps': '310/537', 'elapsed_time': '21m 10s', 'remaining_time': '15m 30s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.095'}
+{'loss': '0.2403', 'grad_norm': '0.2533', 'learning_rate': '1.596e-05', 'token_acc': '0.9125', 'epoch': '0.5867', 'global_step/max_steps': '315/537', 'elapsed_time': '21m 27s', 'remaining_time': '15m 7s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.086'}
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:1040: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3VLModel.forward`. Use `cache` instead.
+  output = func(self, *args, **kwargs)
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+{'loss': '0.2442', 'grad_norm': '0.3516', 'learning_rate': '1.536e-05', 'token_acc': '0.91', 'epoch': '0.596', 'global_step/max_steps': '320/537', 'elapsed_time': '21m 44s', 'remaining_time': '14m 44s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.074'}
+{'loss': '0.2394', 'grad_norm': '0.276', 'learning_rate': '1.476e-05', 'token_acc': '0.9133', 'epoch': '0.6054', 'global_step/max_steps': '325/537', 'elapsed_time': '22m 1s', 'remaining_time': '14m 22s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.066'}
+{'loss': '0.255', 'grad_norm': '0.213', 'learning_rate': '1.417e-05', 'token_acc': '0.9072', 'epoch': '0.6147', 'global_step/max_steps': '330/537', 'elapsed_time': '22m 18s', 'remaining_time': '13m 59s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.055'}
+{'loss': '0.2525', 'grad_norm': '0.1863', 'learning_rate': '1.359e-05', 'token_acc': '0.9073', 'epoch': '0.624', 'global_step/max_steps': '335/537', 'elapsed_time': '22m 36s', 'remaining_time': '13m 37s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.047'}
+{'loss': '0.2559', 'grad_norm': '0.2111', 'learning_rate': '1.301e-05', 'token_acc': '0.9055', 'epoch': '0.6333', 'global_step/max_steps': '340/537', 'elapsed_time': '22m 54s', 'remaining_time': '13m 16s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.04'}
+{'loss': '0.2463', 'grad_norm': '0.2961', 'learning_rate': '1.243e-05', 'token_acc': '0.908', 'epoch': '0.6426', 'global_step/max_steps': '345/537', 'elapsed_time': '23m 10s', 'remaining_time': '12m 54s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.029'}
+{'loss': '0.2532', 'grad_norm': '0.2387', 'learning_rate': '1.187e-05', 'token_acc': '0.9072', 'epoch': '0.6519', 'global_step/max_steps': '350/537', 'elapsed_time': '23m 28s', 'remaining_time': '12m 32s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.022'}
+{'loss': '0.252', 'grad_norm': '0.2384', 'learning_rate': '1.131e-05', 'token_acc': '0.908', 'epoch': '0.6612', 'global_step/max_steps': '355/537', 'elapsed_time': '23m 45s', 'remaining_time': '12m 11s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.014'}
+{'loss': '0.2241', 'grad_norm': '0.2977', 'learning_rate': '1.076e-05', 'token_acc': '0.9182', 'epoch': '0.6705', 'global_step/max_steps': '360/537', 'elapsed_time': '24m 1s', 'remaining_time': '11m 49s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '4.004'}
+{'loss': '0.2452', 'grad_norm': '0.2894', 'learning_rate': '1.021e-05', 'token_acc': '0.91', 'epoch': '0.6799', 'global_step/max_steps': '365/537', 'elapsed_time': '24m 19s', 'remaining_time': '11m 27s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.997'}
+{'loss': '0.2444', 'grad_norm': '0.3192', 'learning_rate': '9.68e-06', 'token_acc': '0.911', 'epoch': '0.6892', 'global_step/max_steps': '370/537', 'elapsed_time': '24m 35s', 'remaining_time': '11m 6s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.987'}
+{'loss': '0.2457', 'grad_norm': '0.2661', 'learning_rate': '9.16e-06', 'token_acc': '0.9112', 'epoch': '0.6985', 'global_step/max_steps': '375/537', 'elapsed_time': '24m 53s', 'remaining_time': '10m 45s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.982'}
+{'loss': '0.2436', 'grad_norm': '0.2562', 'learning_rate': '8.65e-06', 'token_acc': '0.9105', 'epoch': '0.7078', 'global_step/max_steps': '380/537', 'elapsed_time': '25m 10s', 'remaining_time': '10m 24s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.974'}
+{'loss': '0.2497', 'grad_norm': '0.2505', 'learning_rate': '8.14e-06', 'token_acc': '0.91', 'epoch': '0.7171', 'global_step/max_steps': '385/537', 'elapsed_time': '25m 27s', 'remaining_time': '10m 3s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.966'}
+{'loss': '0.2416', 'grad_norm': '0.2349', 'learning_rate': '7.65e-06', 'token_acc': '0.9127', 'epoch': '0.7264', 'global_step/max_steps': '390/537', 'elapsed_time': '25m 44s', 'remaining_time': '9m 42s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.958'}
+{'loss': '0.2544', 'grad_norm': '0.2841', 'learning_rate': '7.18e-06', 'token_acc': '0.9065', 'epoch': '0.7357', 'global_step/max_steps': '395/537', 'elapsed_time': '26m 0s', 'remaining_time': '9m 21s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.951'}
+{'loss': '0.2353', 'grad_norm': '0.2479', 'learning_rate': '6.71e-06', 'token_acc': '0.9142', 'epoch': '0.7451', 'global_step/max_steps': '400/537', 'elapsed_time': '26m 18s', 'remaining_time': '9m 0s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.945'}
+{'loss': '0.245', 'grad_norm': '0.2458', 'learning_rate': '6.26e-06', 'token_acc': '0.9109', 'epoch': '0.7544', 'global_step/max_steps': '405/537', 'elapsed_time': '26m 35s', 'remaining_time': '8m 40s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.938'}
+{'loss': '0.2381', 'grad_norm': '0.1997', 'learning_rate': '5.81e-06', 'token_acc': '0.9132', 'epoch': '0.7637', 'global_step/max_steps': '410/537', 'elapsed_time': '26m 53s', 'remaining_time': '8m 20s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.933'}
+{'loss': '0.2438', 'grad_norm': '0.2545', 'learning_rate': '5.39e-06', 'token_acc': '0.9099', 'epoch': '0.773', 'global_step/max_steps': '415/537', 'elapsed_time': '27m 9s', 'remaining_time': '7m 59s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.926'}
+{'loss': '0.2482', 'grad_norm': '0.2469', 'learning_rate': '4.97e-06', 'token_acc': '0.9098', 'epoch': '0.7823', 'global_step/max_steps': '420/537', 'elapsed_time': '27m 26s', 'remaining_time': '7m 39s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.92'}
+{'loss': '0.2515', 'grad_norm': '0.3293', 'learning_rate': '4.57e-06', 'token_acc': '0.9085', 'epoch': '0.7916', 'global_step/max_steps': '425/537', 'elapsed_time': '27m 43s', 'remaining_time': '7m 18s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.912'}
+{'loss': '0.2414', 'grad_norm': '0.2204', 'learning_rate': '4.19e-06', 'token_acc': '0.9112', 'epoch': '0.8009', 'global_step/max_steps': '430/537', 'elapsed_time': '28m 0s', 'remaining_time': '6m 58s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.906'}
+{'loss': '0.2526', 'grad_norm': '0.2444', 'learning_rate': '3.82e-06', 'token_acc': '0.9083', 'epoch': '0.8102', 'global_step/max_steps': '435/537', 'elapsed_time': '28m 17s', 'remaining_time': '6m 38s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.901'}
+{'loss': '0.236', 'grad_norm': '0.2276', 'learning_rate': '3.47e-06', 'token_acc': '0.9134', 'epoch': '0.8196', 'global_step/max_steps': '440/537', 'elapsed_time': '28m 34s', 'remaining_time': '6m 18s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.896'}
+{'loss': '0.243', 'grad_norm': '0.2715', 'learning_rate': '3.13e-06', 'token_acc': '0.9117', 'epoch': '0.8289', 'global_step/max_steps': '445/537', 'elapsed_time': '28m 51s', 'remaining_time': '5m 58s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.89'}
+{'loss': '0.2472', 'grad_norm': '0.2423', 'learning_rate': '2.8e-06', 'token_acc': '0.9088', 'epoch': '0.8382', 'global_step/max_steps': '450/537', 'elapsed_time': '29m 9s', 'remaining_time': '5m 38s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.887'}
+{'loss': '0.2395', 'grad_norm': '0.2372', 'learning_rate': '2.5e-06', 'token_acc': '0.9117', 'epoch': '0.8475', 'global_step/max_steps': '455/537', 'elapsed_time': '29m 27s', 'remaining_time': '5m 19s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.884'}
+{'loss': '0.2435', 'grad_norm': '0.2143', 'learning_rate': '2.21e-06', 'token_acc': '0.9103', 'epoch': '0.8568', 'global_step/max_steps': '460/537', 'elapsed_time': '29m 46s', 'remaining_time': '4m 59s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.883'}
+{'loss': '0.2438', 'grad_norm': '0.2398', 'learning_rate': '1.94e-06', 'token_acc': '0.9106', 'epoch': '0.8661', 'global_step/max_steps': '465/537', 'elapsed_time': '30m 3s', 'remaining_time': '4m 39s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.877'}
+{'loss': '0.2342', 'grad_norm': '0.2514', 'learning_rate': '1.68e-06', 'token_acc': '0.9136', 'epoch': '0.8754', 'global_step/max_steps': '470/537', 'elapsed_time': '30m 20s', 'remaining_time': '4m 20s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.873'}
+{'loss': '0.2365', 'grad_norm': '0.2297', 'learning_rate': '1.44e-06', 'token_acc': '0.9146', 'epoch': '0.8847', 'global_step/max_steps': '475/537', 'elapsed_time': '30m 39s', 'remaining_time': '4m 0s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.872'}
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+/usr/local/lib/python3.12/dist-packages/transformers/utils/generic.py:1040: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3VLModel.forward`. Use `cache` instead.
+  output = func(self, *args, **kwargs)
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+                                                        
+
+
+                                                        
+
+[INFO:swift] last_model_checkpoint: /root/ckpt/trs_main/checkpoint-537
+[INFO:swift] best_model_checkpoint: None
+[INFO:swift] images_dir: /root/ckpt/trs_main/images
+[INFO:swift] End time of running main: 2026-12-08 22:56:45.118236
+
+{'loss': '0.2585', 'grad_norm': '0.2894', 'learning_rate': '1.22e-06', 'token_acc': '0.9067', 'epoch': '0.8941', 'global_step/max_steps': '480/537', 'elapsed_time': '30m 56s', 'remaining_time': '3m 40s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.867'}
+{'loss': '0.2414', 'grad_norm': '0.2533', 'learning_rate': '1.02e-06', 'token_acc': '0.9113', 'epoch': '0.9034', 'global_step/max_steps': '485/537', 'elapsed_time': '31m 14s', 'remaining_time': '3m 21s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.864'}
+{'loss': '0.2454', 'grad_norm': '0.222', 'learning_rate': '8.3e-07', 'token_acc': '0.9089', 'epoch': '0.9127', 'global_step/max_steps': '490/537', 'elapsed_time': '31m 31s', 'remaining_time': '3m 1s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.859'}
+{'loss': '0.2567', 'grad_norm': '0.2287', 'learning_rate': '6.7e-07', 'token_acc': '0.9076', 'epoch': '0.922', 'global_step/max_steps': '495/537', 'elapsed_time': '31m 48s', 'remaining_time': '2m 42s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.854'}
+{'loss': '0.2442', 'grad_norm': '0.2074', 'learning_rate': '5.2e-07', 'token_acc': '0.9089', 'epoch': '0.9313', 'global_step/max_steps': '500/537', 'elapsed_time': '32m 5s', 'remaining_time': '2m 22s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.85'}
+{'loss': '0.2485', 'grad_norm': '0.2408', 'learning_rate': '3.9e-07', 'token_acc': '0.9081', 'epoch': '0.9406', 'global_step/max_steps': '505/537', 'elapsed_time': '32m 23s', 'remaining_time': '2m 3s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.848'}
+{'loss': '0.248', 'grad_norm': '0.2478', 'learning_rate': '2.8e-07', 'token_acc': '0.9098', 'epoch': '0.9499', 'global_step/max_steps': '510/537', 'elapsed_time': '32m 40s', 'remaining_time': '1m 44s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.844'}
+{'loss': '0.2441', 'grad_norm': '0.2915', 'learning_rate': '1.8e-07', 'token_acc': '0.9117', 'epoch': '0.9593', 'global_step/max_steps': '515/537', 'elapsed_time': '32m 58s', 'remaining_time': '1m 25s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.841'}
+{'loss': '0.2416', 'grad_norm': '0.1826', 'learning_rate': '1.1e-07', 'token_acc': '0.9112', 'epoch': '0.9686', 'global_step/max_steps': '520/537', 'elapsed_time': '33m 17s', 'remaining_time': '1m 5s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.84'}
+{'loss': '0.2468', 'grad_norm': '0.2503', 'learning_rate': '5e-08', 'token_acc': '0.9083', 'epoch': '0.9779', 'global_step/max_steps': '525/537', 'elapsed_time': '33m 33s', 'remaining_time': '46s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.834'}
+{'loss': '0.2334', 'grad_norm': '0.2123', 'learning_rate': '2e-08', 'token_acc': '0.9146', 'epoch': '0.9872', 'global_step/max_steps': '530/537', 'elapsed_time': '33m 50s', 'remaining_time': '27s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.831'}
+{'loss': '0.2436', 'grad_norm': '0.2926', 'learning_rate': '0', 'token_acc': '0.9114', 'epoch': '0.9965', 'global_step/max_steps': '535/537', 'elapsed_time': '34m 8s', 'remaining_time': '8s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.827'}
+{'train_runtime': '2055', 'train_samples_per_second': '2.09', 'train_steps_per_second': '0.261', 'train_loss': '0.2704', 'token_acc': '0.9163', 'epoch': '1', 'global_step/max_steps': '537/537', 'elapsed_time': '34m 15s', 'remaining_time': '0s', 'memory(GiB)': '52.04', 'train_speed(s/it)': '3.827'}

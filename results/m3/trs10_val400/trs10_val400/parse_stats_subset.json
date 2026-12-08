@@ -1,0 +1,11 @@
+{
+  "clips": 400,
+  "kept_zero": 2,
+  "finish": {
+    "length": 171,
+    "stop": 229
+  },
+  "out_tokens_mean": 3325,
+  "kept_per_clip": 23.61,
+  "note": "subset of trs10_val (generated with max_tokens 6144); kept_zero = clips with 0 kept tuples"
+}

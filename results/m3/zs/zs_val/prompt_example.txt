@@ -1,0 +1,25 @@
+<|im_start|>user
+Frame 1: <|vision_start|><|image_pad|><|vision_end|>
+Frame 2: <|vision_start|><|image_pad|><|vision_end|>
+Frame 3: <|vision_start|><|image_pad|><|vision_end|>
+Frame 4: <|vision_start|><|image_pad|><|vision_end|>
+Frame 5: <|vision_start|><|image_pad|><|vision_end|>
+Frame 6: <|vision_start|><|image_pad|><|vision_end|>
+Frame 7: <|vision_start|><|image_pad|><|vision_end|>
+Frame 8: <|vision_start|><|image_pad|><|vision_end|>
+### Task
+Analyze the provided video frames and generate a Dynamic Scene Graph representing the interactions.
+
+### Output Format
+Return ONLY a Python list of tuples. Each entry must strictly follow this schema:
+(subject-id, relation, object-id, start_frame, end_frame)
+
+### Definitions
+- subject-id / object-id: the class label of the entity followed by an instance number (e.g., 'person-0', 'cup/glass/bottle-0'). Choose class labels from: bag, bed, blanket, book, box, broom, chair, closet/cabinet, clothes, cup/glass/bottle, dish, door, doorknob, doorway, floor, food, groceries, laptop, light, medicine, mirror, paper/notebook, person, phone/camera, picture, pillow, refrigerator, sandwich, shelf, shoe, sofa/couch, table, television, towel, vacuum, window
+- relation: the action or spatial predicate. Choose from: above, behind, beneath, carrying, covered_by, drinking_from, eating, have_it_on_the_back, holding, in, in_front_of, leaning_on, looking_at, lying_on, not_contacting, not_looking_at, on_the_side_of, other_relationship, sitting_on, standing_on, touching, twisting, unsure, wearing, wiping, writing_on
+- start_frame / end_frame: frame numbers (1 to 8) between which the relation holds.
+
+### Requirements
+- Be as comprehensive as possible. Cover all plausible interactions.
+- Strictly follow the vocabulary for entity and relation.<|im_end|>
+<|im_start|>assistant
