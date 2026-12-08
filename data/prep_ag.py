@@ -32,9 +32,10 @@ CLIP_LEN, MIN_TRAIN_LEN = 8, 4
 RTYPES = (("attention_relationship", "att"), ("spatial_relationship", "spa"), ("contacting_relationship", "con"))
 
 
-def load():
+def load(variant: str = "full"):
     ann = DATA / "ag" / "annotations"
-    with open(ann / "object_bbox_and_relationship.pkl", "rb") as f:
+    name = "object_bbox_and_relationship_filtersmall.pkl" if variant == "filtersmall" else "object_bbox_and_relationship.pkl"
+    with open(ann / name, "rb") as f:
         objs = pickle.load(f)
     with open(ann / "person_bbox.pkl", "rb") as f:
         persons = pickle.load(f)
@@ -117,25 +118,32 @@ def build_clips(video, frames, split, objs, persons, stats):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stats", action="store_true", help="print the stats JSON")
+    ap.add_argument("--variant", choices=["full", "filtersmall"], default="full",
+                    help="filtersmall: STTran's GT where boxes with a short edge < 16 px are marked invisible "
+                         "(the standard SGDet evaluation GT); written to processed/ag_filtersmall/")
     args = ap.parse_args()
+    out_name = "ag" if args.variant == "full" else "ag_filtersmall"
 
-    objs, persons = load()
+    objs, persons = load(args.variant)
     vids = valid_videos(objs, persons)
     val = val_split(list(vids["train"]))
-    (REPO / "data" / "splits").mkdir(parents=True, exist_ok=True)
-    (REPO / "data" / "splits" / "ag_val_videos.txt").write_text("\n".join(sorted(val)) + "\n")
+    if args.variant == "full":  # the val split is defined once, from the full GT
+        (REPO / "data" / "splits").mkdir(parents=True, exist_ok=True)
+        (REPO / "data" / "splits" / "ag_val_videos.txt").write_text("\n".join(sorted(val)) + "\n")
+    else:
+        val = set((REPO / "data" / "splits" / "ag_val_videos.txt").read_text().split())
 
     split_videos = {
         "train": {v: f for v, f in vids["train"].items() if v not in val},
         "val": {v: f for v, f in vids["train"].items() if v in val},
         "test": vids["test"],
     }
-    report = {"source": "STTran-style filtering, 8-frame windows", "splits": {}}
+    report = {"source": f"STTran-style filtering, 8-frame windows, GT variant {args.variant}", "splits": {}}
     for split, vd in split_videos.items():
         stats = collections.Counter()
         src_split = "test" if split == "test" else "train"
         rows = (c for v in sorted(vd) for c in build_clips(v, vd[v], src_split, objs, persons, stats))
-        n = write_jsonl(DATA / "processed" / "ag" / f"{split}.jsonl", rows)
+        n = write_jsonl(DATA / "processed" / out_name / f"{split}.jsonl", rows)
         report["splits"][split] = {
             "videos": len(vd),
             "frames": sum(len(f) for f in vd.values()),
@@ -147,7 +155,7 @@ def main():
     rels = sorted({r for fs in objs.values() for o in fs if o["visible"] for f, _ in RTYPES for r in (o[f] or [])})
     report["object_classes"] = len(classes) + 1  # + person
     report["relation_classes"] = len(rels)
-    out = REPO / "results" / "data_stats_ag.json"
+    out = REPO / "results" / f"data_stats_{out_name}.json"
     out.write_text(json.dumps(report, indent=2))
     if args.stats:
         print(json.dumps(report, indent=2))

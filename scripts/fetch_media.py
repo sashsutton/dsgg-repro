@@ -43,10 +43,10 @@ def ffmpeg_bin() -> str:
     return imageio_ffmpeg.get_ffmpeg_exe()
 
 
-def needed_frames(dataset: str) -> dict[str, list[int]]:
-    """{video: sorted 0-based decoded frame indices} over all splits."""
+def needed_frames(dataset: str, splits=("train", "val", "test")) -> dict[str, list[int]]:
+    """{video: sorted 0-based decoded frame indices} over the given splits."""
     need = collections.defaultdict(set)
-    for split in ("train", "val", "test"):
+    for split in splits:
         for c in read_jsonl(DATA / "processed" / dataset / f"{split}.jsonl"):
             for f in c["frames"]:
                 need[c["video"]].add(int(str(f).split(".")[0]) - 1 if dataset == "ag" else int(f))
@@ -138,10 +138,11 @@ def main():
     ap.add_argument("--source", choices=["zip", "remote"], default="zip")
     ap.add_argument("--workers", type=int, default=os.cpu_count())
     ap.add_argument("--limit", type=int, default=0, help="only the first N videos (smoke test)")
+    ap.add_argument("--splits", default="train,val,test", help="comma-separated, e.g. test")
     a = ap.parse_args()
 
     t0 = time.time()
-    need = needed_frames(a.dataset)
+    need = needed_frames(a.dataset, tuple(a.splits.split(",")))
     videos = sorted(need)[: a.limit or None]
     src = Source(a.dataset, a.source)
     missing = [v for v in videos if v.removesuffix(".mp4") not in src.index]

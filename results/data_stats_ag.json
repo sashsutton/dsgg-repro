@@ -1,5 +1,5 @@
 {
-  "source": "STTran-style filtering, 8-frame windows",
+  "source": "STTran-style filtering, 8-frame windows, GT variant full",
   "splits": {
     "train": {
       "videos": 7205,
