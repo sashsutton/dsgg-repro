@@ -120,6 +120,19 @@ dsgg-repro/
 
 ## 7. Milestones
 
+> **Re-scoped 2026-12-08 (budget):** the user cannot add funds. Remaining credit was $49.43 (GPU and AI usage share it). Everything below M2 is replaced by **one GPU session on the M3 H100 VM** (hard stop 01:30 UTC, about 5.5 h, about $27), in priority order:
+> 1. zero-shot Qwen3-VL-8B on AG val;
+> 2. 10% TRS run, which doubles as the smoke/resume check;
+> 3. 10% frame-wise run (C3: training time and recall), replacing the lr sweep (lr fixed at App. C's 4e-5);
+> 4. MAIN: TRS on about 30% of AG train, evaluated on full AG test (SGCls+ recall, GT-only precision) vs OED (C1, C2);
+> 5. IAF on 10%, with nDCG on val (C4), if time allows;
+> 6. judge precision for the main model, if time allows.
+>
+> Dropped: full-data training, SAM 3/SGDet, VidVRD, PVSG, SGQA/SGRet, InternVL, second judge.
+> Then the **paper**: a reproducibility study. It combines the evaluation findings (GT-protocol mismatch, unreliable judge, GT-only precision matching the paper's baselines, calibrated evaluators) with the reduced-scale replication of C1–C4. Written locally (no GPU).
+> The original M4–M8 below are kept for reference only.
+
+
 **M0 — Infrastructure and data** · Depends on: none
 - *Outcome:* AG and VidVRD clips, frames and GT exist in the common TRS format on GPU-reachable storage. Model weights are cached.
 - *Changes:* `data/prep_ag.py` (Charades 480p videos and AG `object_bbox_and_relationship.pkl`/`person_bbox.pkl`, giving 8-frame windows; invisible objects filtered out), `data/prep_vidvrd.py` (stride-15 sampling), `data/trs.py`, `data/splits/`, `tests/test_trs.py`, `results/access.json`. VM setup script. Check GitHub again for an official release, and check access to every model and dataset listed under Risks.
@@ -189,7 +202,7 @@ dsgg-repro/
 ## 9. Progress log
 
 **Progress**
-- [x] M0 — done 2026-12-08 00:40 CET (commits 3e95d9c, b61cabb, f89fd62) · [x] M1 — done 2026-12-08 (commit below; 25 tests) · [x] M2 — done 2026-12-08 20:35 CET: evaluator calibration PASSED for both baselines; judge sanity gate FAILED (handled per Decision log) · [ ] M3 (running since 2026-12-08: text format + parser + SFT builder done locally, commit b9a9edb; GPU smoke run in progress) · [ ] M4 · [ ] M5 · [ ] M6 · [ ] M7 · [ ] M8
+- [x] M0 — done 2026-12-08 00:40 CET (commits 3e95d9c, b61cabb, f89fd62) · [x] M1 — done 2026-12-08 (commit below; 25 tests) · [x] M2 — done 2026-12-08 20:35 CET: evaluator calibration PASSED for both baselines; judge sanity gate FAILED (handled per Decision log) · [ ] M3+ (re-scoped single GPU session, running since 20:05 UTC 2026-12-08, hard stop 01:30 UTC) · [ ] M4 · [ ] M5 · [ ] M6 · [ ] M7 · [ ] M8
 
 **Surprises**
 - (paper) §4.1 gives lr 1e-5 and "rank and scaling factor 32". App C gives lr 4e-5, r 32, α 64. Resolved in M3.
@@ -214,6 +227,7 @@ dsgg-repro/
 - (paper) The Fig 11 prompt asks for `start_second`. Clips are 8 irregularly spaced keyframes. We use frame indices.
 
 **Decision log**
+- 2026-12-08: **Budget re-scope** (the user can't add funds; $49.43 left, shared by GPU and AI). One GPU session; subagents run on Claude Sonnet 5.5 and check in sparsely. The lr conflict is resolved by using App. C's 4e-5 without a sweep. The paper becomes a reproducibility study.
 - 2026-12-08: **Precision protocol.** The primary precision is GT-only (no judge): reproducible, and it matches the paper's baseline numbers within 0–3. Judge-based SGCls+ precision is reported as secondary, with the judge's measured reliability (57.5% truthful / 84.0% adversarial rejection). SGDet uses GT-only precision only. C2 is judged on GT-only precision. C6 (judge robustness) is re-scoped to report how judge choice changes method rankings, and M8 adds Gemma-4 as a second judge.
 - 2026-12-08: Ours vs OED comparisons use the full AG GT (OED's own protocol, and it matches the paper's Tab 2 for OED).
 - 2026-12-08: M2 started. Table 4 gates corrected from the rendered PDF (see Surprises).
