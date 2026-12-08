@@ -202,7 +202,7 @@ dsgg-repro/
 ## 9. Progress log
 
 **Progress**
-- [x] M0 — done 2026-12-08 00:40 CET (commits 3e95d9c, b61cabb, f89fd62) · [x] M1 — done 2026-12-08 (commit below; 25 tests) · [x] M2 — done 2026-12-08 20:35 CET: evaluator calibration PASSED for both baselines; judge sanity gate FAILED (handled per Decision log) · [ ] M3+ (re-scoped single GPU session, running since 20:05 UTC 2026-12-08, hard stop 01:30 UTC) · [ ] M4 · [ ] M5 · [ ] M6 · [ ] M7 · [ ] M8
+- [x] M0 — done 2026-12-08 00:40 CET (commits 3e95d9c, b61cabb, f89fd62) · [x] M1 — done 2026-12-08 (commit below; 25 tests) · [x] M2 — done 2026-12-08 20:35 CET: evaluator calibration PASSED for both baselines; judge sanity gate FAILED (handled per Decision log) · [x] M3+ — done 2026-12-09 00:50 CET (commit 7329e61; ~$18 GPU; steps 1–4 and 6 ran, IAF dropped) · [ ] M4 · [ ] M5 · [ ] M6 · [ ] M7 · [ ] M8
 
 **Surprises**
 - (paper) §4.1 gives lr 1e-5 and "rank and scaling factor 32". App C gives lr 4e-5, r 32, α 64. Resolved in M3.
@@ -224,6 +224,15 @@ dsgg-repro/
 - (M2) Memory: this machine has 14 GB and rebooted once while the 1.7 GB OED export was being scored. Large prediction files are now streamed (`eval/topk_trs.py`, ~18 MB peak). The plan's working copy now lives in `docs/PLAN.md` (the reboot wiped `/tmp`).
 - (M2) **Judge-based precision is unreliable and reorders methods.** With our judge (default protocol, 100% coverage), SGCls+ P@1/10/20 becomes OED 70.6/61.9/54.7 and STTran 84.2/63.4/56.5. Without the judge it is OED 51.0/34.9/23.7 and STTran 30.8/20.2/15.8, and the paper's Tab 8 has OED 54.1/35.2/22.8 and STTran 32.7/22.6/16.9. The judge accepts 40.7% of OED's and ~40% of STTran's non-GT tuples, and puts STTran above OED, the reverse of both the GT-only ranking and the paper. The paper's baseline precision is close to GT-only, so its judge must have accepted almost no extra baseline triplets. Its protocol cannot be recovered from the text. Also, our judge sees only labels, so SGDet judge precision ignores boxes and is not meaningful (66.0/58.4/52.1 for OED).
 - (M3) The AG spatial relation `in` reads person-first (top objects: doorway, blanket, clothes), unlike the other five spatial relations. Training targets write above/beneath/behind/in_front_of/on_the_side_of object-first and everything else person-first. The parser canonicalises by whichever side names the person. Target length on AG train: TRS mean 1,270 chars (p95 2,420, max ~5K); frame-wise mean 3,822 chars (3.0× longer, max ~15K).
+- (M3+) **Results on AG, SGCls+, full GT.** W/N R@10/20/50; GT-only P@1/10/20.
+  - Zero-shot Qwen3-VL-8B (val): 17.9/19.7/22.4, 19.1/21.5/24.2; 45.7/14.7/8.6. 7.5% parse failures.
+  - TRS fine-tuned on 10% (val): 33.2/34.3/36.5, 36.4/38.4/40.5; 51.6/25.8/14.9.
+  - **MAIN, TRS on 20% (test):** 32.5/33.6/35.8, 35.1/36.9/38.9; 52.4/28.0/16.1; judge P 81.8/54.7/40.2.
+  - OED (test): 42.1/52.6/64.1, 44.3→43.8/55.4/66.2; 51.0/34.9/23.7; judge P 70.6/61.9/54.7.
+  - Paper's own model: 47.3/61.1/71.7, 46.6/60.3/69.5; judge P 59.1/53.1/38.2.
+  - At 20% data, C1 (recall > OED) and C2 (precision > OED) are **not reproduced**. Our recall saturates from K=10 to K=50 (35→39), because the model emits few distinct relations per frame. OED keeps gaining with K, and so does the paper's model.
+- (M3+) **C3 (TRS vs frame-wise, 10%, 400 val clips):** TRS training is 1.55× faster (paper 2.3×) and uses 37 vs 57 GiB. TRS scores higher: N R@10/20/50 35.0/37.0/39.0 vs 31.4/32.9/35.0, P@1/10/20 50.8/25.5/14.8 vs 45.0/22.9/12.4. Direction reproduced; the size differs (paper +1.3 R@10).
+- (M3+) **Looping:** greedy decoding repeats tuples until the token cap in 30–48% of outputs (zero-shot and fine-tuned alike). This contradicts the paper's claim that MLLMs "know when to stop". Full epoch measured at about 2.9 H100-h (2.06 samples/s, LoRA r32, sdpa).
 - (paper) The Fig 11 prompt asks for `start_second`. Clips are 8 irregularly spaced keyframes. We use frame indices.
 
 **Decision log**
