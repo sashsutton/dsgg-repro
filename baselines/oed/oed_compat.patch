@@ -1,0 +1,61 @@
+diff --git a/datasets/coco_video_parser.py b/datasets/coco_video_parser.py
+index 1f362f7..0643718 100644
+--- a/datasets/coco_video_parser.py
++++ b/datasets/coco_video_parser.py
+@@ -110,7 +110,7 @@ class CocoVID(COCO):
+             list[int]: Image ids of given video id.
+         """
+         img_infos = self.vidToImgs[vidId]
+-        ids = list(np.zeros([len(img_infos)], dtype=np.int))
++        ids = list(np.zeros([len(img_infos)], dtype=np.int64))
+ 
+         for i, img_info in enumerate(img_infos):
+             ids[i] = img_info["id"]
+diff --git a/datasets/parsers/coco_video_parser.py b/datasets/parsers/coco_video_parser.py
+index 21f48af..3e2a7a2 100644
+--- a/datasets/parsers/coco_video_parser.py
++++ b/datasets/parsers/coco_video_parser.py
+@@ -117,7 +117,7 @@ class CocoVID(COCO):
+             list[int]: Image ids of given video id.
+         """
+         img_infos = self.vidToImgs[vidId]
+-        ids = list(np.zeros([len(img_infos)], dtype=np.int))
++        ids = list(np.zeros([len(img_infos)], dtype=np.int64))
+         for img_info in img_infos:
+             ids[img_info['frame_id']] = img_info['id']
+         return ids
+diff --git a/main.py b/main.py
+index 96540e3..24b8285 100644
+--- a/main.py
++++ b/main.py
+@@ -283,7 +283,7 @@ def main(args):
+             checkpoint = torch.hub.load_state_dict_from_url(
+                 args.resume, map_location='cpu', check_hash=True)
+         else:
+-            checkpoint = torch.load(args.resume, map_location='cpu')
++            checkpoint = torch.load(args.resume, map_location='cpu', weights_only=False)
+         model_without_ddp.load_state_dict(checkpoint['model'], strict=False)
+         if not args.eval and 'optimizer' in checkpoint and 'lr_scheduler' in checkpoint and 'epoch' in checkpoint:
+             optimizer.load_state_dict(checkpoint['optimizer'])
+@@ -297,7 +297,7 @@ def main(args):
+             optimizer.param_groups[1]['lr'] *= 0.1
+ 
+     elif args.pretrained:
+-        checkpoint = torch.load(args.pretrained, map_location='cpu')
++        checkpoint = torch.load(args.pretrained, map_location='cpu', weights_only=False)
+         if args.eval:
+             model_without_ddp.load_state_dict(checkpoint['model'], strict=False)
+         else:
+diff --git a/scripts/eval_temporal_sgdet.py b/scripts/eval_temporal_sgdet.py
+index 4159a62..fecb4f9 100644
+--- a/scripts/eval_temporal_sgdet.py
++++ b/scripts/eval_temporal_sgdet.py
+@@ -13,7 +13,7 @@ def run_eval(device='0', ckpt_path='exps/params/sgdet/temporal/checkpoint_3.pth'
+                     --use_env \
+                     main.py \
+                     --dataset_file ag_multi \
+-                    --ag_path data/action-genome \
++                    --ag_path $AG_PATH \
+                     --backbone resnet50 \
+                     --num_queries 100 \
+                     --dec_layers_hopd 6 \

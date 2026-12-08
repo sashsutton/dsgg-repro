@@ -1,0 +1,14 @@
+{
+  "P@1": 30.83,
+  "P@10": 20.23,
+  "P@20": 15.75,
+  "clips": 7888,
+  "tuples": 157760,
+  "judged": 132912,
+  "judge_missing": 132912,
+  "judge_coverage": 0.0,
+  "mode": "sgcls_plus",
+  "tiou": 0.5,
+  "pad": true,
+  "requests_written": 132912
+}

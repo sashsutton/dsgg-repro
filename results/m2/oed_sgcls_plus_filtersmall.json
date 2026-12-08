@@ -1,0 +1,26 @@
+{
+  "with": {
+    "frames": 54371,
+    "frames_without_gt": 0,
+    "clips_missing_pred": 0,
+    "R@10": 43.33,
+    "R@20": 53.69,
+    "R@50": 64.95,
+    "mode": "sgcls_plus",
+    "constraint": "with",
+    "pad": false,
+    "chunks": 12
+  },
+  "no": {
+    "frames": 54371,
+    "frames_without_gt": 0,
+    "clips_missing_pred": 0,
+    "R@10": 45.41,
+    "R@20": 57.3,
+    "R@50": 67.96,
+    "mode": "sgcls_plus",
+    "constraint": "no",
+    "pad": false,
+    "chunks": 12
+  }
+}

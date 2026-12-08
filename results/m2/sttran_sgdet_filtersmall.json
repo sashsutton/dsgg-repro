@@ -1,0 +1,24 @@
+{
+  "with": {
+    "R@10": 24.44,
+    "R@20": 33.49,
+    "R@50": 36.72,
+    "frames": 54371,
+    "frames_without_gt": 0,
+    "clips_missing_pred": 0,
+    "mode": "sgdet",
+    "constraint": "with",
+    "pad": false
+  },
+  "no": {
+    "R@10": 23.8,
+    "R@20": 35.28,
+    "R@50": 48.27,
+    "frames": 54371,
+    "frames_without_gt": 0,
+    "clips_missing_pred": 0,
+    "mode": "sgdet",
+    "constraint": "no",
+    "pad": false
+  }
+}
