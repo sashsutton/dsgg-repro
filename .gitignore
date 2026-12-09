@@ -1,9 +1,45 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
 .pytest_cache/
+.ipynb_checkpoints/
 .venv/
-# data and checkpoints live in $DSGG_DATA (default ~/dsgg-data), never in the repo
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Secrets: never commit tokens or keys (the HF token lives in the Lor secret "hf-token")
+.env
+.env.*
+*token*.txt
+*.pem
+*.key
+
+# Data, frames and model artifacts live in $DSGG_DATA (default ~/dsgg-data), never in the repo
 *.pkl
 *.zip
+*.tgz
+*.tar
+*.tar.gz
 *.mp4
+*.jpg
+*.png
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.jsonl.gz
 checkpoints/
+runs/
+outputs/
+wandb/
+events.out.tfevents.*
+
+# Large regenerable result files (keep the small JSON summaries)
+results/judge/throughput_requests.jsonl

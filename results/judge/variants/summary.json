@@ -1,0 +1,65 @@
+{
+  "literal": {
+    "kwargs": {
+      "ag_spatial_flip": false
+    },
+    "seconds": 35.8,
+    "ag/true": 48.4,
+    "ag/adv": 83.4,
+    "vidvrd/true": 59.2,
+    "vidvrd/adv": 84.0,
+    "all/true": 53.8,
+    "all/adv": 83.7,
+    "ag_spa": [
+      37.86,
+      78.16
+    ]
+  },
+  "flip": {
+    "kwargs": {},
+    "seconds": 33.9,
+    "ag/true": 55.8,
+    "ag/adv": 84.0,
+    "vidvrd/true": 59.2,
+    "vidvrd/adv": 84.0,
+    "all/true": 57.5,
+    "all/adv": 84.0,
+    "ag_spa": [
+      55.83,
+      79.61
+    ]
+  },
+  "flip_noint": {
+    "kwargs": {
+      "interval": "none"
+    },
+    "seconds": 33.8,
+    "ag/true": 56.8,
+    "ag/adv": 82.4,
+    "vidvrd/true": 62.6,
+    "vidvrd/adv": 80.4,
+    "all/true": 59.7,
+    "all/adv": 81.4,
+    "ag_spa": [
+      53.88,
+      80.58
+    ]
+  },
+  "flip_noint_nolab": {
+    "kwargs": {
+      "interval": "none",
+      "frame_labels": false
+    },
+    "seconds": 24.6,
+    "ag/true": 57.0,
+    "ag/adv": 80.8,
+    "vidvrd/true": 65.8,
+    "vidvrd/adv": 78.6,
+    "all/true": 61.4,
+    "all/adv": 79.7,
+    "ag_spa": [
+      59.22,
+      76.21
+    ]
+  }
+}

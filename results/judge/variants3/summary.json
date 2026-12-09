@@ -1,0 +1,84 @@
+{
+  "crop": {
+    "kwargs": {
+      "crop": true
+    },
+    "seconds": 14.5,
+    "ag/true": 58.0,
+    "ag/adv": 81.0,
+    "vidvrd/true": 63.2,
+    "vidvrd/adv": 80.8,
+    "all/true": 60.6,
+    "all/adv": 80.9,
+    "sel/all/true": 60.0,
+    "sel/all/adv": 82.8,
+    "held/all/true": 61.2,
+    "held/all/adv": 79.0,
+    "ag_spa": [
+      54.85,
+      77.18
+    ]
+  },
+  "video_noint": {
+    "kwargs": {
+      "video": true,
+      "interval": "none"
+    },
+    "seconds": 13.8,
+    "ag/true": 52.8,
+    "ag/adv": 81.4,
+    "vidvrd/true": 63.2,
+    "vidvrd/adv": 80.2,
+    "all/true": 58.0,
+    "all/adv": 80.8,
+    "sel/all/true": 58.4,
+    "sel/all/adv": 82.8,
+    "held/all/true": 57.6,
+    "held/all/adv": 78.8,
+    "ag_spa": [
+      50.97,
+      78.64
+    ]
+  },
+  "flip_lenient": {
+    "kwargs": {
+      "note": "Labels come from a fixed vocabulary, so object and relation names may be approximate; answer Yes if the triplet is a reasonable description of the video."
+    },
+    "seconds": 34.7,
+    "ag/true": 60.2,
+    "ag/adv": 82.4,
+    "vidvrd/true": 66.0,
+    "vidvrd/adv": 80.6,
+    "all/true": 63.1,
+    "all/adv": 81.5,
+    "sel/all/true": 61.6,
+    "sel/all/adv": 82.2,
+    "held/all/true": 64.6,
+    "held/all/adv": 80.8,
+    "ag_spa": [
+      64.56,
+      76.21
+    ]
+  },
+  "crop_lenient": {
+    "kwargs": {
+      "crop": true,
+      "note": "Labels come from a fixed vocabulary, so object and relation names may be approximate; answer Yes if the triplet is a reasonable description of the video."
+    },
+    "seconds": 20.4,
+    "ag/true": 57.2,
+    "ag/adv": 82.8,
+    "vidvrd/true": 59.6,
+    "vidvrd/adv": 83.0,
+    "all/true": 58.4,
+    "all/adv": 82.9,
+    "sel/all/true": 56.6,
+    "sel/all/adv": 85.2,
+    "held/all/true": 60.2,
+    "held/all/adv": 80.6,
+    "ag_spa": [
+      56.31,
+      78.64
+    ]
+  }
+}

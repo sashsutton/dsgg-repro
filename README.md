@@ -4,7 +4,7 @@ An independent reproduction of **"A Closer Look at Dynamic Scene Graph Generatio
 
 The paper fine-tunes an MLLM (Qwen3-VL-8B) to write video scene graphs top-down: relations first, then grounding with SAM 3. It outputs relations as time intervals (*Temporal Relation Sets*, TRS) and orders them by importance (*Importance-Aware Fine-tuning*, IAF). It also proposes five new evaluation metrics. The authors have not released code. This repo rebuilds the data pipeline, the evaluation suite and the baselines from the paper's text, checks each piece against published numbers, and then trains the model.
 
-The full plan, with every decision, risk, milestone and a running log of surprises, is in [`docs/PLAN.md`](docs/PLAN.md).
+The full plan, with every decision, risk, milestone and a running log of surprises, is in [`docs/PLAN.md`](docs/PLAN.md). **For writing the paper, start with [`docs/PAPER_NOTES.md`](docs/PAPER_NOTES.md):** a self-contained brief with claim-by-claim verdicts, every results table with its source file, implementation details, deviations, limitations and costs.
 
 ---
 
@@ -15,12 +15,9 @@ The full plan, with every decision, risk, milestone and a running log of surpris
 | M0 | Data: Action Genome + VidVRD → 8-frame clips with TRS ground truth; frame extraction | ✅ done |
 | M1 | Evaluators: recall (SGDet / SGCls+), precision, nDCG; 25 tests | ✅ done |
 | M2 | Calibrate evaluators on published baselines (STTran, OED); MLLM judge | ✅ done (judge gate failed, see below) |
-| M3 | Zero-shot Qwen3-VL-8B + LoRA fine-tuning smoke test | next |
-| M4 | Main AG runs: frame-wise vs TRS, SAM 3 grounding | |
-| M5 | Importance-Aware Fine-tuning (IAF), nDCG | |
-| M6 | Downstream: scene-graph retrieval (SGRet) and QA (SGQA) | |
-| M7 | VidVRD | |
-| M8 | Robustness: second judge, per-class analysis | |
+| M3+ | Zero-shot Qwen3-VL-8B; LoRA on 10% (TRS vs frame-wise); main TRS run on 20% evaluated on AG test; judge | ✅ done (re-scoped for budget) |
+| — | IAF/nDCG, SAM 3 SGDet, VidVRD, PVSG, SGQA/SGRet, full-data training | ❌ dropped (budget) |
+| Paper | Reproducibility report | in progress (`docs/PAPER_NOTES.md`) |
 
 ### Findings so far
 
@@ -49,9 +46,24 @@ The full plan, with every decision, risk, milestone and a running log of surpris
 
 The paper's baseline precision matches **GT-only** precision within 0–3 points. Our judge accepts about 40% of the baselines' non-GT triplets and puts STTran above OED. **Decision:** GT-only precision is the primary number. Judge precision is reported alongside it, with the judge's measured reliability. Details: [`results/judge/REPORT_judge.md`](results/judge/REPORT_judge.md).
 
-**4. Action Genome spatial labels describe the object relative to the person.** `beneath` is mostly chair or floor. Any text shown to a model (judge prompts, fine-tuning targets) must read "chair beneath person", not "person beneath chair". Internally, triplets are stored person → object.
+**4. Method replication at reduced scale** (Qwen3-VL-8B + LoRA, AG, SGCls+, full GT; source: `results/m3/`).
 
-**Spend so far:** about $15 of cloud compute (M0–M2).
+| | Eval set | No-constraint R@10/20/50 | GT-only P@1/10/20 |
+|---|---|---|---|
+| Zero-shot | val | 19.1 / 21.5 / 24.2 | 45.7 / 14.7 / 8.6 |
+| TRS, 10% of train | val | 36.4 / 38.4 / 40.5 | 51.6 / 25.8 / 14.9 |
+| **TRS, 20% of train** | **test** | **35.1 / 36.9 / 38.9** | **52.4 / 28.0 / 16.1** |
+| OED (official checkpoint) | test | 43.8 / 55.4 / 66.2 | 51.0 / 34.9 / 23.7 |
+| Paper, full data | test | 46.6 / 60.3 / 69.5 | (judge) 59.1 / 53.1 / 38.2 |
+
+- **Fine-tuning works:** it roughly doubles zero-shot recall, and unparseable outputs fall from 7.5% to under 0.3%.
+- **TRS vs frame-wise** (10% of the data): training is 1.55× faster (the paper says 2.3×), and TRS scores higher on every metric.
+- **Not reproduced at 20% data:** the model doesn't beat OED. Its recall barely grows with K, because it emits few distinct relations per frame.
+- **Looping outputs:** 30–48% of greedy outputs repeat until the token cap, which contradicts the paper's claim that MLLMs "know when to stop".
+
+**5. Action Genome spatial labels describe the object relative to the person.** `beneath` is mostly chair or floor. Any text shown to a model (judge prompts, fine-tuning targets) must read "chair beneath person", not "person beneath chair". Internally, triplets are stored person → object.
+
+**Compute spend:** about $33 of cloud GPU/VM time in total (breakdown in `docs/PAPER_NOTES.md` §8).
 
 ---
 
@@ -76,6 +88,13 @@ eval/        metrics (CPU) and the judge (GPU)
 baselines/   STTran and OED: setup notes, inference, exporters
   sttran/README.md      T4 + PyTorch 1.1 image recipe; export_sttran.py
   oed/README.md         compat patch for modern PyTorch; infer_dump.py, eval_dump.py, eval_chunked.py; export_oed.py
+infer/       MLLM text format and inference
+  textfmt.py            prompts (fine-tuned / zero-shot), TRS target text, robust output parser
+  generate.py           vLLM batch inference -> predictions in our clip format (+ parse stats)
+train/       LoRA fine-tuning with ms-swift
+  build_sft.py          clips -> ms-swift JSONL (--order trs|framewise|iaf, --frac)
+  configs/qwen3vl8b_trs.sh  training arguments (LoRA r32/a64, lr 4e-5, 1 epoch, bs1 x GA8)
+  sft.sh, m3_pipeline.sh    the M3 runs as executed on one H100
 scripts/
   check_access.py       which models, repos and datasets are reachable -> results/access.json
   fetch_media.py        download videos and extract only the frames we use (JPEG)
@@ -84,7 +103,8 @@ scripts/
   judge_*.sh            judge VM setup, sanity run, batch run
 tests/       pytest: TRS round trip on all clips, recall / precision / nDCG unit cases
 results/     every reported number as JSON, by milestone (m2/, judge/, sanity/, data_stats_*.json)
-docs/PLAN.md the experiment plan and progress log
+docs/PLAN.md       the experiment plan and progress log
+docs/PAPER_NOTES.md  self-contained brief for writing the reproducibility paper
 ```
 
 ---
